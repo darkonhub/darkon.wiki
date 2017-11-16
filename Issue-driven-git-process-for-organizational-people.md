@@ -1,5 +1,3 @@
-# Issue driven git process for organizational people
-
 ## Care
 - Don't rebase to master
 - Don't push your commit to master directly
@@ -57,8 +55,7 @@ $ git rebase --continue
 $ git push origin issue-97
 ```
 
-9. Make pull request in github
+9. Make pull request in Github
 
 ### Reference
 [Git-Branching-Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
-
