@@ -1,6 +1,6 @@
 ## Article
-- [Issue driven git process for organizational people](../Issue-driven-git-process-for-organizational-people)
-- [Release check list](../Release-Check-List)
+- [Issue driven git process for organizational people](wiki/Issue-driven-git-process-for-organizational-people)
+- [Release check list](wiki/Release-Check-List)
 
 ## Stat
 [darkon monthly download count](https://bigquery.cloud.google.com/savedquery/99445290404:705aee0e1c47414fb2e724f7a6432d05)
