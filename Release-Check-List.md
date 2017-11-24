@@ -1,5 +1,3 @@
-## Release Check List
-
 ### Update version
 * `/info.json`
 * `/docs/src/version.rst`
