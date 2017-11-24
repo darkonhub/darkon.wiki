@@ -2,7 +2,7 @@
 * `/info.json`
 * `/docs/src/version.rst`
 
-### Build tox
+### Run all of test in tox
 ```bash
 $ tox
 ```
