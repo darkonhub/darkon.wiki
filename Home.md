@@ -7,3 +7,10 @@
 
 [darkon weekly download count](
 https://bigquery.cloud.google.com/savedquery/99445290404:3143ea17fdc14014a2262a2da7529b3d)
+
+
+## Reset opengraph cache 
+- fb: https://developers.facebook.com/tools/debug/sharing/
+- twitter: https://cards-dev.twitter.com/validator
+- kakao: https://developers.kakao.com/docs/cache
+- telegram: @WebpageBot
